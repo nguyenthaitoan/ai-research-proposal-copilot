@@ -1,4 +1,6 @@
 ---
+name: rpg-checkpoint-protocol
+description: "Defines hard-stop checkpoints between stages. Agent never auto-advances. Use as reference for stage transitions."
 inclusion: manual
 ---
 

@@ -55,8 +55,9 @@ graph LR
 
 ```bash
 # Copy skills vào dự án
-cp -r skills/ .claude/skills/    # cho Claude Code
-cp -r skills/ .agents/skills/    # cho Kiro
+cp -r skills/ .claude/skills/         # cho Claude Code
+cp -r skills/ .agents/skills/         # cho Kiro / Antigravity
+cp -r skills/ ~/.gemini/config/skills/ # cho Antigravity (global)
 ```
 
 Sau đó bắt đầu với:

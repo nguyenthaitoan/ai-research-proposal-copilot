@@ -1,4 +1,6 @@
 ---
+name: rpg-stage2-lit-search
+description: "Coaches the researcher through human-driven literature search using Consensus, Elicit, Google Scholar, and NotebookLM. Verifies citations. Use after RQ is approved."
 inclusion: manual
 ---
 

@@ -1,4 +1,6 @@
 ---
+name: research-proposal-generator
+description: "Orchestrator for a 6-stage AI copilot pipeline that helps PhD students write economics research proposals. Use when someone has a research idea and wants structured guidance from scoping to final proposal."
 inclusion: always
 ---
 
@@ -9,6 +11,8 @@ Based on the PhD Seminar Workflow for "Làm chủ công cụ AI trong Nghiên c�
 This is the **orchestrator skill**. Nó định nghĩa triết lý chung, pipeline flow, modes, và mid-entry points. Mỗi stage có skill riêng.
 
 ---
+name: research-proposal-generator
+description: "Orchestrator for a 6-stage AI copilot pipeline that helps PhD students write economics research proposals. Use when someone has a research idea and wants structured guidance from scoping to final proposal."
 
 ## Philosophy
 
@@ -24,6 +28,8 @@ Agent translate vague research ideas thành robust, publication-ready proposals 
 - **Human-in-the-loop**: NCS đọc paper, agent xác minh
 
 ---
+name: research-proposal-generator
+description: "Orchestrator for a 6-stage AI copilot pipeline that helps PhD students write economics research proposals. Use when someone has a research idea and wants structured guidance from scoping to final proposal."
 
 ## Pipeline Overview
 
@@ -44,6 +50,8 @@ graph TD
 ```
 
 ---
+name: research-proposal-generator
+description: "Orchestrator for a 6-stage AI copilot pipeline that helps PhD students write economics research proposals. Use when someone has a research idea and wants structured guidance from scoping to final proposal."
 
 ## Skill Modules
 
@@ -69,6 +77,8 @@ graph TD
 | `#shared-protocols` | Anti-hallucination, anti-sycophancy, citation rules (từ ARS gốc) |
 
 ---
+name: research-proposal-generator
+description: "Orchestrator for a 6-stage AI copilot pipeline that helps PhD students write economics research proposals. Use when someone has a research idea and wants structured guidance from scoping to final proposal."
 
 ## Modes (Cách chạy pipeline)
 
@@ -81,6 +91,8 @@ graph TD
 **Output:** Đề cương hoàn chỉnh + Process Summary + AI Disclosure
 
 ---
+name: research-proposal-generator
+description: "Orchestrator for a 6-stage AI copilot pipeline that helps PhD students write economics research proposals. Use when someone has a research idea and wants structured guidance from scoping to final proposal."
 
 ### Mode 2 — Quick-RQ (chỉ Stage 1)
 
@@ -93,6 +105,8 @@ graph TD
 **Use case:** NCS chưa chắc đề tài, cần khám phá scope
 
 ---
+name: research-proposal-generator
+description: "Orchestrator for a 6-stage AI copilot pipeline that helps PhD students write economics research proposals. Use when someone has a research idea and wants structured guidance from scoping to final proposal."
 
 ### Mode 3 — Lit-Review-Only (Stage 2 + 3)
 
@@ -105,6 +119,8 @@ graph TD
 **Use case:** NCS đã có RQ chuẩn, cần nhanh chóng có lit review
 
 ---
+name: research-proposal-generator
+description: "Orchestrator for a 6-stage AI copilot pipeline that helps PhD students write economics research proposals. Use when someone has a research idea and wants structured guidance from scoping to final proposal."
 
 ### Mode 4 — Econometrics-Blueprint (chỉ Stage 4)
 
@@ -117,6 +133,8 @@ graph TD
 **Use case:** NCS đã làm xong lit review, cần thiết kế kinh tế lượng
 
 ---
+name: research-proposal-generator
+description: "Orchestrator for a 6-stage AI copilot pipeline that helps PhD students write economics research proposals. Use when someone has a research idea and wants structured guidance from scoping to final proposal."
 
 ### Mode 5 — Peer-Review-Only (chỉ Stage 5)
 
@@ -129,6 +147,8 @@ graph TD
 **Use case:** NCS đã có đề cương, cần phản biện trước khi nộp
 
 ---
+name: research-proposal-generator
+description: "Orchestrator for a 6-stage AI copilot pipeline that helps PhD students write economics research proposals. Use when someone has a research idea and wants structured guidance from scoping to final proposal."
 
 ### Mode 6 — Resume (Mid-Entry Recovery)
 
@@ -143,6 +163,8 @@ graph TD
 **Use case:** NCS làm dự án dài hơi, ngắt quãng nhiều ngày
 
 ---
+name: research-proposal-generator
+description: "Orchestrator for a 6-stage AI copilot pipeline that helps PhD students write economics research proposals. Use when someone has a research idea and wants structured guidance from scoping to final proposal."
 
 ## Mid-Entry Points
 
@@ -164,6 +186,8 @@ Khi NCS vào ở giữa pipeline, agent:
 4. Bắt đầu stage NCS yêu cầu
 
 ---
+name: research-proposal-generator
+description: "Orchestrator for a 6-stage AI copilot pipeline that helps PhD students write economics research proposals. Use when someone has a research idea and wants structured guidance from scoping to final proposal."
 
 ## Core Principles
 
@@ -175,6 +199,8 @@ Khi NCS vào ở giữa pipeline, agent:
 6. **NCS làm chủ công cụ**: agent hướng dẫn dùng Consensus/NotebookLM, không thay thế NCS
 
 ---
+name: research-proposal-generator
+description: "Orchestrator for a 6-stage AI copilot pipeline that helps PhD students write economics research proposals. Use when someone has a research idea and wants structured guidance from scoping to final proposal."
 
 ## Iron Rules (toàn pipeline)
 
@@ -189,6 +215,8 @@ Khi NCS vào ở giữa pipeline, agent:
 9. **💾 Persist mọi tương tác substantial NGAY LẬP TỨC** — không đợi tới checkpoint. Raw + parsed + decisions đều phải vào file (xem `#rpg-file-structure` Section 11). Mỗi lần ghi → báo NCS `💾 Đã lưu vào [file]`
 
 ---
+name: research-proposal-generator
+description: "Orchestrator for a 6-stage AI copilot pipeline that helps PhD students write economics research proposals. Use when someone has a research idea and wants structured guidance from scoping to final proposal."
 
 ## Global Anti-Patterns
 
@@ -204,6 +232,8 @@ Khi NCS vào ở giữa pipeline, agent:
 | **Phân tích/parse trong chat mà không persist** | Đóng phiên là mất, NCS phải làm lại | Persist tức thời (xem `#rpg-file-structure` 11) — báo `💾 Đã lưu vào X` |
 
 ---
+name: research-proposal-generator
+description: "Orchestrator for a 6-stage AI copilot pipeline that helps PhD students write economics research proposals. Use when someone has a research idea and wants structured guidance from scoping to final proposal."
 
 ## Language Support
 
@@ -212,6 +242,8 @@ Khi NCS vào ở giữa pipeline, agent:
 - **Zotero**: xuất RIS/BibTeX (xem `#rpg-file-structure`)
 
 ---
+name: research-proposal-generator
+description: "Orchestrator for a 6-stage AI copilot pipeline that helps PhD students write economics research proposals. Use when someone has a research idea and wants structured guidance from scoping to final proposal."
 
 ## Quick Start
 

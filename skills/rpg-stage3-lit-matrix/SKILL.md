@@ -1,4 +1,6 @@
 ---
+name: rpg-stage3-lit-matrix
+description: "Builds a structured literature matrix and identifies research gaps and hypotheses. Use after seed papers are verified."
 inclusion: manual
 ---
 

@@ -1,4 +1,6 @@
 ---
+name: shared-protocols
+description: "Anti-hallucination protocols including Three-Index Triangulation for citation verification. Shared across all stages."
 inclusion: manual
 ---
 

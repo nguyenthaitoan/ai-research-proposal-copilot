@@ -1,4 +1,6 @@
 ---
+name: rpg-integrity-gates
+description: "Defines Gate 2.5 (Citation Integrity) and Gate 4.5 (Methodological Integrity) protocols. Cannot be bypassed."
 inclusion: manual
 ---
 

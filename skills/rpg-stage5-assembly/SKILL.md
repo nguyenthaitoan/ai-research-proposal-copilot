@@ -1,4 +1,6 @@
 ---
+name: rpg-stage5-assembly
+description: "Assembles the full research proposal and runs multi-perspective peer review. Use after all stages pass integrity gates."
 inclusion: manual
 ---
 

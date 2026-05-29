@@ -55,8 +55,9 @@ graph LR
 
 ```bash
 # Copy skills into your project
-cp -r skills/ .claude/skills/    # for Claude Code
-cp -r skills/ .agents/skills/    # for Kiro
+cp -r skills/ .claude/skills/         # for Claude Code
+cp -r skills/ .agents/skills/         # for Kiro / Antigravity
+cp -r skills/ ~/.gemini/config/skills/ # for Antigravity (global)
 ```
 
 Then start with:

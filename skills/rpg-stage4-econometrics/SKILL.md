@@ -1,4 +1,6 @@
 ---
+name: rpg-stage4-econometrics
+description: "Designs econometric models, identification strategies, and generates Stata/R code. Use after gaps and hypotheses are defined."
 inclusion: manual
 ---
 

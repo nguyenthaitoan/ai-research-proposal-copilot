@@ -1,4 +1,6 @@
 ---
+name: rpg-stage6-process-summary
+description: "Documents the human-AI collaboration process and generates a traceability matrix. Use after proposal is complete."
 inclusion: manual
 ---
 

@@ -1,4 +1,6 @@
 ---
+name: rpg-human-tools-guide
+description: "Guides researchers on using external AI tools (Consensus, Elicit, NotebookLM, Research Rabbit) for literature search. Companion to Stage 2."
 inclusion: manual
 ---
 

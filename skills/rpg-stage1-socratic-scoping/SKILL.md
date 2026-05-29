@@ -1,4 +1,6 @@
 ---
+name: rpg-stage1-socratic-scoping
+description: "Refines a raw research idea into a precise Research Question and specific objectives via Socratic dialogue. Use when starting a new research proposal."
 inclusion: manual
 ---
 

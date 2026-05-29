@@ -8,7 +8,7 @@ Claude Code loads skills from `~/.claude/skills/` (global) or from your project'
 
 ```bash
 # Clone the repository
-git clone https://github.com/Imbad0202/ai-research-proposal-copilot.git
+git clone https://github.com/nguyenthaitoan/ai-research-proposal-copilot.git
 
 # Copy skills to global location
 cp -r ai-research-proposal-copilot/skills/* ~/.claude/skills/
@@ -45,7 +45,29 @@ cp -r ai-research-proposal-copilot/skills/* .agents/skills/
 
 ---
 
-## Option 3: ChatGPT / Gemini / Other AI Tools
+## Option 3: Antigravity (Gemini Agent)
+
+Antigravity loads skills from `.agents/skills/` (workspace) or `~/.gemini/config/skills/` (global).
+
+### Workspace installation
+
+```bash
+# Inside your project directory
+mkdir -p .agents/skills
+cp -r ai-research-proposal-copilot/skills/* .agents/skills/
+```
+
+### Global installation
+
+```bash
+cp -r ai-research-proposal-copilot/skills/* ~/.gemini/config/skills/
+```
+
+The SKILL.md files include both `name` + `description` (required by Antigravity) and `inclusion` (used by Kiro), so they work in both systems without modification.
+
+---
+
+## Option 4: ChatGPT / Gemini / Other AI Tools
 
 No installation needed. See [adapting-for-other-tools.md](adapting-for-other-tools.md) for how to use the SKILL.md files as prompts.
 

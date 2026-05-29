@@ -1,4 +1,6 @@
 ---
+name: rpg-file-structure
+description: "Defines the standard project directory structure, checkpoint files, and reference registry. Use as reference for file organization."
 inclusion: manual
 ---
 
