@@ -125,8 +125,8 @@ You are free to share and adapt this material for any purpose, including commerc
 If you use this pipeline in your teaching or research, please cite:
 
 ```
-Wu, C.-I. (2026). AI Research Proposal Copilot: A Human-in-the-Loop Pipeline
-for Economics Research Proposals. https://github.com/Imbad0202/ai-research-proposal-copilot
+Nguyen, T. T. (2026). AI Research Proposal Copilot: A Human-in-the-Loop Pipeline
+for Economics Research Proposals. https://github.com/nguyenthaitoan/ai-research-proposal-copilot
 ```
 
 ## Contributing
